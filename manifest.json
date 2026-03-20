@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "WEBP to PNG Copier",
+  "version": "1.0",
+  "description": "Adds a context menu option to copy any image as a PNG.",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "offscreen",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
