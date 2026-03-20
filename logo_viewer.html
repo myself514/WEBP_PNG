@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Extension Logo Viewer</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #fff;
+            font-family: system-ui, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            gap: 40px;
+            align-items: flex-end;
+            margin-top: 20px;
+        }
+        .box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        p {
+            max-width: 600px;
+            color: #b3b3b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Your New Extension Logo</h1>
+    <p>I have generated an SVG logo for you. Fun fact: You can use your brand new extension right here to convert these SVGs into the PNGs required for the store!</p>
+    
+    <div class="container">
+        <!-- 300x300 Logo for Edge Store Listing -->
+        <div class="box">
+            <img src="logo.svg" width="300" height="300" alt="300x300 Store Logo" />
+            <br>
+            <span>300x300 (Store Logo)</span>
+            <small>Right-click -> Copy Image as PNG</small>
+        </div>
+
+        <!-- 128x128 Logo for Extension Settings -->
+        <div class="box">
+            <img src="logo.svg" width="128" height="128" alt="128x128 Extension Icon" />
+            <br>
+            <span>128x128 (Extension Icon)</span>
+            <small>Right-click -> Copy Image as PNG</small>
+        </div>
+    </div>
+</body>
+</html>
